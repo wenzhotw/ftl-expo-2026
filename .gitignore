@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# 海報原始 PDF 含有個人資料，不放進 repo
+*.pdf
